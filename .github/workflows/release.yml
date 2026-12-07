@@ -9,6 +9,7 @@ permissions:
 
 env:
   TAG_PREFIX: v
+  GIT_USER: x-access-token
   BUNDLE_DIR: domains/desktop/frontend/src-tauri/target/release/bundle
   APPIMAGE_EXTRACT_AND_RUN: "1"
   NO_STRIP: "true"
@@ -18,7 +19,11 @@ jobs:
   build-and-release:
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v4
+      - name: Clone the tagged commit (actions/checkout does not support sha256 repositories)
+        run: |
+          credentials=$(printf '%s:%s' "$GIT_USER" "$GH_TOKEN" | base64 -w0)
+          git -c http.extraheader="AUTHORIZATION: basic $credentials" clone --depth 1 \
+            --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" .
       - name: Check the tag matches the application version
         run: |
           package_version=$(jq -r .version package.json)
