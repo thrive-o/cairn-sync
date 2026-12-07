@@ -1,0 +1,23 @@
+{
+  "name": "proton-drive-unofficial",
+  "private": true,
+  "version": "0.1.0",
+  "license": "GPL-3.0-only",
+  "workspaces": [
+    "domains/*/server",
+    "domains/*/frontend",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "bunx biome check . && bun run --cwd domains/desktop/frontend lint:rust",
+    "format": "bunx biome check --write .",
+    "typecheck": "bun run --filter '*' --sequential typecheck",
+    "test": "bun run --filter '*' --sequential test",
+    "build": "bun run --cwd domains/desktop/frontend build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}

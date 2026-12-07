@@ -1,0 +1,17 @@
+{
+  "name": "@proton-drive-unofficial/sync-server",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "bun test",
+    "build": "bun build --minify --target=bun src/main.ts --outfile dist/sync.js"
+  },
+  "dependencies": {
+    "@proton-drive-unofficial/sync-protocol": "workspace:*"
+  },
+  "devDependencies": {
+    "@proton-drive-unofficial/test-support": "workspace:*"
+  }
+}

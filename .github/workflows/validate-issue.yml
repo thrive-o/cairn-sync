@@ -1,0 +1,58 @@
+name: Validate issue
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  INVALID_LABEL: invalid
+  INVALID_EXIT_CODE: "1"
+  GH_TOKEN: ${{ github.token }}
+  ISSUE_NUMBER: ${{ github.event.issue.number }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/ISSUE_TEMPLATE
+            packages/issue-validation
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: "1.4.5"
+      - name: Check the title and the layout
+        id: check
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          status=0
+          bun packages/issue-validation/src/main.ts > problems.md || status=$?
+          if [ "$status" -eq 0 ]; then
+            echo "valid=true" >> "$GITHUB_OUTPUT"
+          elif [ "$status" -eq "$INVALID_EXIT_CODE" ]; then
+            echo "valid=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "The check itself failed (exit $status)."
+            exit "$status"
+          fi
+      - name: Flag the issue
+        if: steps.check.outputs.valid == 'false'
+        run: |
+          gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --add-label "$INVALID_LABEL"
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
+            --body-file problems.md --edit-last --create-if-none
+      - name: Clear the flag
+        if: steps.check.outputs.valid == 'true'
+        run: |
+          labels=$(gh issue view "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" \
+            --json labels --jq '.labels[].name')
+          if grep -qx "$INVALID_LABEL" <<< "$labels"; then
+            gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --remove-label "$INVALID_LABEL"
+          fi

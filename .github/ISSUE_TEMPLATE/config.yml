@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Proton Drive or Proton account problem
+    url: https://proton.me/support
+    about: This project is unofficial. Problems with Proton services belong to Proton support.

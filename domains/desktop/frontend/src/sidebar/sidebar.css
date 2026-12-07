@@ -1,0 +1,32 @@
+body.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-right: 1px solid var(--border);
+}
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.dot {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--bg);
+  background: var(--dot-idle);
+}
+.dot[data-state="syncing"] {
+  background: var(--dot-syncing);
+}
+.dot[data-state="synced"] {
+  background: var(--dot-synced);
+}
+.dot[data-state="error"] {
+  background: var(--dot-error);
+}

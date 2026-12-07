@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proton Drive Bridge settings</title>
+    <link rel="stylesheet" href="settings.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Proton Drive Bridge</h1>
+      <p class="notice">
+        Third-party application, not officially supported by Proton. It is not affiliated with
+        Proton AG.
+      </p>
+      <form id="settings-form">
+        <label for="local-folder">Local folder</label>
+        <div class="row">
+          <input id="local-folder" type="text" required />
+          <button type="button" id="pick-folder">Choose</button>
+        </div>
+        <label for="remote-folder">Proton Drive folder (must already exist)</label>
+        <input id="remote-folder" type="text" required placeholder="/my-files/Sync" />
+        <div class="row">
+          <button type="submit">Save and start sync</button>
+          <button type="button" id="sync-now">Sync now</button>
+          <button type="button" id="stop-sync">Stop</button>
+          <button type="button" id="connect-account">Connect account</button>
+        </div>
+      </form>
+      <p id="status" role="status">Idle</p>
+      <ul id="log"></ul>
+    </main>
+    <script src="settings.js"></script>
+  </body>
+</html>

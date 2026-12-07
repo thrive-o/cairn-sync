@@ -1,0 +1,39 @@
+body.header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 10px;
+  border-bottom: 1px solid var(--border);
+}
+body.header .icon-button {
+  width: 32px;
+  height: 32px;
+}
+.split {
+  display: flex;
+  align-items: center;
+}
+.split .icon-button:first-child {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.split .arrow {
+  width: 14px;
+  height: 22px;
+  margin-left: 1px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  background: var(--hover);
+}
+.split .arrow:hover:not(:disabled) {
+  background: var(--border);
+}
+.split .arrow svg {
+  width: 10px;
+  height: 10px;
+}
+#title {
+  margin: 0 0 0 10px;
+  font-size: 1rem;
+  font-weight: 600;
+}

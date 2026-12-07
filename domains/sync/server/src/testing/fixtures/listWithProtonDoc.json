@@ -1,0 +1,28 @@
+[
+  {
+    "uid": "VOL~docA",
+    "parentUid": "VOL~folderProbe",
+    "name": { "ok": true, "value": "Untitled document" },
+    "keyAuthor": { "ok": true, "value": "user@example.com" },
+    "nameAuthor": { "ok": true, "value": "user@example.com" },
+    "directRole": "admin",
+    "ownedBy": { "email": "user@example.com" },
+    "type": "file",
+    "mediaType": "application/vnd.proton.doc",
+    "isShared": false,
+    "isSharedByUrl": false,
+    "creationTime": "2026-12-07T13:54:48.000Z",
+    "modificationTime": "2026-12-07T13:54:48.000Z",
+    "totalStorageSize": 1200,
+    "activeRevision": {
+      "uid": "VOL~docA~rev1",
+      "state": "active",
+      "creationTime": "2026-12-07T13:54:48.000Z",
+      "contentAuthor": { "ok": true, "value": "user@example.com" },
+      "storageSize": 1200,
+      "isImported": false,
+      "claimedDigests": {}
+    },
+    "treeEventScopeId": "VOL"
+  }
+]

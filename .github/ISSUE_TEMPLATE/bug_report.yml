@@ -1,0 +1,68 @@
+name: Bug report
+description: Something does not work as documented
+title: "fix(scope): short description"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use a Conventional Commits title: `fix(sync): ...`, `fix(desktop): ...`.
+        Never paste credentials, tokens or private file names.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Sync engine
+        - Desktop shell (window, sidebar, header, tray)
+        - Drag and drop
+        - Account connection
+        - Build and packaging
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happens, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: cli-version
+    attributes:
+      label: Proton Drive CLI version
+      description: Output of `proton-drive --version`.
+    validations:
+      required: false
+  - type: input
+    id: system
+    attributes:
+      label: Distribution, desktop and session
+      placeholder: "Ubuntu 26.04, GNOME, Wayland"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sync events or logs
+      description: Remove personal data first.
+      render: text
+    validations:
+      required: false

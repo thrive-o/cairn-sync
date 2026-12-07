@@ -1,0 +1,25 @@
+[package]
+name = "proton-drive-bridge"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Unofficial Proton Drive desktop app with two-way folder sync"
+
+[lib]
+name = "proton_drive_bridge_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png", "unstable"] }
+tauri-plugin-shell = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.23"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+webkit2gtk = "3.1"
+gtk = "0.19"

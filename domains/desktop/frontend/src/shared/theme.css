@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f4f4f7;
+  --fg: #1c1b22;
+  --muted: #6b6a76;
+  --hover: #e4e3ec;
+  --accent: #6d4aff;
+  --border: #dcdbe4;
+  --dot-idle: transparent;
+  --dot-syncing: #2563eb;
+  --dot-synced: #16a34a;
+  --dot-error: #dc2626;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1a21;
+    --fg: #ececf1;
+    --muted: #9a99a6;
+    --hover: #2a2933;
+    --border: #2c2b35;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, sans-serif;
+  user-select: none;
+}
+.icon-button {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.icon-button:hover {
+  background: var(--hover);
+  color: var(--fg);
+}
+.icon-button[data-active="true"] {
+  background: var(--hover);
+  color: var(--accent);
+}
+.icon-button:disabled {
+  opacity: 0.35;
+  cursor: default;
+  background: transparent;
+  color: var(--muted);
+}
+.icon-button svg {
+  width: 22px;
+  height: 22px;
+}

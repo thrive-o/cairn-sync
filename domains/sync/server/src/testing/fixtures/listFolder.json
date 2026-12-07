@@ -1,0 +1,50 @@
+[
+  {
+    "uid": "VOL~folderSub",
+    "parentUid": "VOL~folderProbe",
+    "name": { "ok": true, "value": "sub" },
+    "keyAuthor": { "ok": true, "value": "user@example.com" },
+    "nameAuthor": { "ok": true, "value": "user@example.com" },
+    "directRole": "admin",
+    "ownedBy": { "email": "user@example.com" },
+    "type": "folder",
+    "isShared": false,
+    "isSharedByUrl": false,
+    "creationTime": "2026-12-07T13:47:26.000Z",
+    "modificationTime": "2026-12-07T13:47:26.000Z",
+    "folder": { "isImported": false },
+    "treeEventScopeId": "VOL"
+  },
+  {
+    "uid": "VOL~fileA",
+    "parentUid": "VOL~folderProbe",
+    "name": { "ok": true, "value": "probe-a.txt" },
+    "keyAuthor": { "ok": true, "value": "user@example.com" },
+    "nameAuthor": { "ok": true, "value": "user@example.com" },
+    "directRole": "admin",
+    "ownedBy": { "email": "user@example.com" },
+    "type": "file",
+    "mediaType": "text/plain;charset=utf-8",
+    "isShared": false,
+    "isSharedByUrl": false,
+    "creationTime": "2026-12-07T13:47:27.000Z",
+    "modificationTime": "2026-12-07T13:47:27.000Z",
+    "totalStorageSize": 93,
+    "activeRevision": {
+      "uid": "VOL~fileA~rev1",
+      "state": "active",
+      "creationTime": "2026-12-07T13:47:27.000Z",
+      "contentAuthor": { "ok": true, "value": "user@example.com" },
+      "storageSize": 93,
+      "isImported": false,
+      "claimedSize": 15,
+      "claimedModificationTime": "2026-12-07T13:47:22.752Z",
+      "claimedDigests": {
+        "sha1": "9bf8494d90d0a368d11c552fb72ee65c4377e152",
+        "sha1Verified": false
+      },
+      "claimedAdditionalMetadata": { "Media": {} }
+    },
+    "treeEventScopeId": "VOL"
+  }
+]

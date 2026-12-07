@@ -1,0 +1,45 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+env:
+  TAG_PREFIX: v
+  BUNDLE_DIR: domains/desktop/frontend/src-tauri/target/release/bundle
+  APPIMAGE_EXTRACT_AND_RUN: "1"
+  NO_STRIP: "true"
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the tag matches the application version
+        run: |
+          package_version=$(jq -r .version package.json)
+          tag_version="${GITHUB_REF_NAME#"$TAG_PREFIX"}"
+          if [ "$package_version" != "$tag_version" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match package.json version $package_version."
+            exit 1
+          fi
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: "1.4.5"
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential libwebkit2gtk-4.1-dev libsoup-3.0-dev \
+            librsvg2-dev libayatana-appindicator3-dev libxdo-dev libssl-dev patchelf
+      - run: bun install --frozen-lockfile
+      - name: Build the deb and the AppImage
+        run: bun run build
+      - name: Publish a draft release
+        run: |
+          gh release create "$GITHUB_REF_NAME" --draft --generate-notes \
+            "$BUNDLE_DIR"/deb/*.deb "$BUNDLE_DIR"/appimage/*.AppImage
