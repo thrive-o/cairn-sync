@@ -1,4 +1,4 @@
-import { SyncEventType, UNSUPPORTED_COUNT_KEY } from "@proton-drive-unofficial/sync-protocol";
+import { SyncEventType, UNSUPPORTED_COUNT_KEY } from "@cairn-sync/sync-protocol";
 
 export interface SyncEventPayload {
   type: string;

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { SyncEventType } from "@proton-drive-unofficial/sync-protocol";
+import { SyncEventType } from "@cairn-sync/sync-protocol";
 import { describeEvent, parseSyncEvent } from "./syncEvents";
 
 describe("parseSyncEvent", () => {

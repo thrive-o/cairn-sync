@@ -8,7 +8,7 @@ export {
   SyncActionType,
   SyncEventType,
   UNSUPPORTED_COUNT_KEY,
-} from "@proton-drive-unofficial/sync-protocol";
+} from "@cairn-sync/sync-protocol";
 
 export const CREDENTIALS_STORE_ENV = "PROTON_DRIVE_CREDENTIALS_STORE";
 

@@ -1,5 +1,5 @@
 {
-  "name": "@proton-drive-unofficial/issue-validation",
+  "name": "@cairn-sync/issue-validation",
   "private": true,
   "license": "GPL-3.0-only",
   "type": "module",

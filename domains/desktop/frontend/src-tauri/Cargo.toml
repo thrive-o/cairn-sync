@@ -1,12 +1,12 @@
 [package]
-name = "proton-drive-bridge"
+name = "cairn"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-only"
-description = "Unofficial Proton Drive desktop app with two-way folder sync"
+description = "Unofficial desktop app with two-way folder sync for Proton Drive"
 
 [lib]
-name = "proton_drive_bridge_lib"
+name = "cairn_lib"
 crate-type = ["rlib"]
 
 [build-dependencies]

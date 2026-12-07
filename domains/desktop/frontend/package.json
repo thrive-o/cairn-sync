@@ -1,5 +1,5 @@
 {
-  "name": "@proton-drive-unofficial/desktop-frontend",
+  "name": "@cairn-sync/desktop-frontend",
   "private": true,
   "license": "GPL-3.0-only",
   "type": "module",
@@ -21,12 +21,12 @@
   "dependencies": {
     "@tauri-apps/api": "^2.0.0",
     "@tauri-apps/plugin-dialog": "^2.0.0",
-    "@proton-drive-unofficial/sync-protocol": "workspace:*"
+    "@cairn-sync/sync-protocol": "workspace:*"
   },
   "devDependencies": {
     "@happy-dom/global-registrator": "^21.0.4",
     "@tauri-apps/cli": "^2.0.0",
     "happy-dom": "^21.0.4",
-    "@proton-drive-unofficial/test-support": "workspace:*"
+    "@cairn-sync/test-support": "workspace:*"
   }
 }

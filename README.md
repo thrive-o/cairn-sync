@@ -1,4 +1,4 @@
-# Proton Drive Bridge
+# Cairn
 
 An unofficial Linux desktop app for Proton Drive. It shows the Proton web apps
 in a light native window and keeps a local folder in two-way sync with Proton
@@ -28,14 +28,14 @@ Download the `.deb` or the `.AppImage` from the releases page, or build them
 yourself as described below.
 
 ```bash
-sudo apt install ./Proton\ Drive\ Bridge_0.1.0_amd64.deb
+sudo apt install ./Cairn_0.1.0_amd64.deb
 ```
 
 For the AppImage, make it executable and run it:
 
 ```bash
-chmod +x Proton\ Drive\ Bridge_0.1.0_amd64.AppImage
-./Proton\ Drive\ Bridge_0.1.0_amd64.AppImage
+chmod +x Cairn_0.1.0_amd64.AppImage
+./Cairn_0.1.0_amd64.AppImage
 ```
 
 Open the app, sign in on the Proton page and approve the sync sign-in window

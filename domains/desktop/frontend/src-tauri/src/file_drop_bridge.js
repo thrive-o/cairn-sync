@@ -23,7 +23,7 @@
     );
   }
 
-  window.__driveBridgeDrop = {
+  window.__cairnFileDrop = {
     enter(names, x, y) {
       state.names = names;
       state.target = null;

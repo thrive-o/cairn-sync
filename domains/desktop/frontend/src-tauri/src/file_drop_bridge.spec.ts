@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
-import { sleep, waitUntil } from "@proton-drive-unofficial/test-support";
+import { sleep, waitUntil } from "@cairn-sync/test-support";
 import { freshImport, useDom } from "../../src/testing/dom";
 
 const BRIDGE = new URL("./file_drop_bridge.js", import.meta.url);
@@ -138,7 +138,7 @@ function dataTransferKeepingDragEvent(): typeof DragEvent {
 }
 
 function bridge(): DropBridge {
-  return (window as unknown as { __driveBridgeDrop: DropBridge }).__driveBridgeDrop;
+  return (window as unknown as { __cairnFileDrop: DropBridge }).__cairnFileDrop;
 }
 
 function record(type: string): void {

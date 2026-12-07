@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { readdir } from "node:fs/promises";
 import { join } from "node:path";
-import { runBunScript, useTempDirectory } from "@proton-drive-unofficial/test-support";
+import { runBunScript, useTempDirectory } from "@cairn-sync/test-support";
 
 const SCRIPT = join(import.meta.dir, "fetchProtonDriveCli.ts");
 const UNSUPPORTED_TARGET = "riscv64-unknown-linux-gnu";

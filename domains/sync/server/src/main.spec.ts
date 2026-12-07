@@ -1,11 +1,7 @@
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
 import { chmod, mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import {
-  EXECUTABLE_MODE,
-  spawnBunScript,
-  useTempDirectory,
-} from "@proton-drive-unofficial/test-support";
+import { EXECUTABLE_MODE, spawnBunScript, useTempDirectory } from "@cairn-sync/test-support";
 import {
   ConfigEnv,
   STOP_COMMAND,

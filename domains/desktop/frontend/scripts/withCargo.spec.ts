@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, test } from "bun:test";
 import { join } from "node:path";
-import { runBunScript, SYSTEM_PATH, useTempDirectory } from "@proton-drive-unofficial/test-support";
+import { runBunScript, SYSTEM_PATH, useTempDirectory } from "@cairn-sync/test-support";
 
 const SCRIPT = join(import.meta.dir, "withCargo.ts");
 const FAILING_EXIT_CODE = 7;

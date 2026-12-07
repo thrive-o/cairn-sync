@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { SyncEventType } from "@proton-drive-unofficial/sync-protocol";
+import { SyncEventType } from "@cairn-sync/sync-protocol";
 import { AppEvent, AuthState, Command, element } from "../shared/backend";
 import { SUBMIT_EVENT } from "../shared/domEvents";
 import { useDom } from "../testing/dom";

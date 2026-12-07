@@ -120,7 +120,7 @@ mod tests {
         let script = call_script(BRIDGE_OVER, &["10".into(), "20".into()]);
         assert_eq!(
             script,
-            "window.__driveBridgeDrop&&window.__driveBridgeDrop.over(10,20);"
+            "window.__cairnFileDrop&&window.__cairnFileDrop.over(10,20);"
         );
     }
 

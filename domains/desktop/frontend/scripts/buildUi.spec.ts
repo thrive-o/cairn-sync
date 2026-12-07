@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { runBunScript, useTempDirectory } from "@proton-drive-unofficial/test-support";
+import { runBunScript, useTempDirectory } from "@cairn-sync/test-support";
 
 const SCRIPT = join(import.meta.dir, "buildUi.ts");
 const PAGES = ["settings", "sidebar", "header"];

@@ -1,6 +1,6 @@
 # Third-party notices
 
-Proton Drive Bridge is licensed under the GNU General Public License,
+Cairn is licensed under the GNU General Public License,
 version 3 only. See `LICENSE`.
 
 It is an unofficial, third-party application. It is not affiliated with,
@@ -29,8 +29,13 @@ their own licenses. See <https://bun.sh/docs/project/licensing>.
 Used under the MIT or Apache-2.0 licenses. The full list of Rust crates is in
 `domains/desktop/frontend/src-tauri/Cargo.lock`.
 
-### Proton Drive icon
+### Application icon
 
-The tray icon, also used as the app icon, is the Proton Drive logo. It is a
-trademark of Proton AG and is not covered by the GPL-3.0-only license of this
-project. Replace it if Proton does not allow this use.
+The app and tray icon is an original drawing (`icons/source.svg`) of stacked
+stones, made for this project and licensed under GPL-3.0-only like the rest of
+the repository. It does not use any Proton logo.
+
+## Trademarks
+
+Proton, Proton Drive and the other Proton product names are trademarks of
+Proton AG. They are used here only to say what the app works with.

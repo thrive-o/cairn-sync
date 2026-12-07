@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "proton-drive-unofficial",
+      "name": "cairn-sync",
       "devDependencies": {
         "@biomejs/biome": "^2.0.0",
         "@types/bun": "latest",
@@ -11,36 +11,36 @@
       },
     },
     "domains/desktop/frontend": {
-      "name": "@proton-drive-unofficial/desktop-frontend",
+      "name": "@cairn-sync/desktop-frontend",
       "dependencies": {
-        "@proton-drive-unofficial/sync-protocol": "workspace:*",
+        "@cairn-sync/sync-protocol": "workspace:*",
         "@tauri-apps/api": "^2.0.0",
         "@tauri-apps/plugin-dialog": "^2.0.0",
       },
       "devDependencies": {
         "@happy-dom/global-registrator": "^21.0.4",
-        "@proton-drive-unofficial/test-support": "workspace:*",
+        "@cairn-sync/test-support": "workspace:*",
         "@tauri-apps/cli": "^2.0.0",
         "happy-dom": "^21.0.4",
       },
     },
     "domains/sync/server": {
-      "name": "@proton-drive-unofficial/sync-server",
+      "name": "@cairn-sync/sync-server",
       "dependencies": {
-        "@proton-drive-unofficial/sync-protocol": "workspace:*",
+        "@cairn-sync/sync-protocol": "workspace:*",
       },
       "devDependencies": {
-        "@proton-drive-unofficial/test-support": "workspace:*",
+        "@cairn-sync/test-support": "workspace:*",
       },
     },
     "packages/issue-validation": {
-      "name": "@proton-drive-unofficial/issue-validation",
+      "name": "@cairn-sync/issue-validation",
     },
     "packages/sync-protocol": {
-      "name": "@proton-drive-unofficial/sync-protocol",
+      "name": "@cairn-sync/sync-protocol",
     },
     "packages/test-support": {
-      "name": "@proton-drive-unofficial/test-support",
+      "name": "@cairn-sync/test-support",
     },
   },
   "packages": {
@@ -68,15 +68,15 @@
 
     "@happy-dom/global-registrator": ["@happy-dom/global-registrator@21.0.4", "", { "dependencies": { "@types/node": ">=20.0.0", "happy-dom": "^21.0.4" } }, "sha512-Bbr0hW9hhDhBf3Jp0EyDlkCbFgbr0z2jd3BMKYOYW+fOkPM4Nx195GMXyCtRCGEgoNn6i09FabXrSkNFm2ONzg=="],
 
-    "@proton-drive-unofficial/desktop-frontend": ["@proton-drive-unofficial/desktop-frontend@workspace:domains/desktop/frontend"],
+    "@cairn-sync/desktop-frontend": ["@cairn-sync/desktop-frontend@workspace:domains/desktop/frontend"],
 
-    "@proton-drive-unofficial/issue-validation": ["@proton-drive-unofficial/issue-validation@workspace:packages/issue-validation"],
+    "@cairn-sync/issue-validation": ["@cairn-sync/issue-validation@workspace:packages/issue-validation"],
 
-    "@proton-drive-unofficial/sync-protocol": ["@proton-drive-unofficial/sync-protocol@workspace:packages/sync-protocol"],
+    "@cairn-sync/sync-protocol": ["@cairn-sync/sync-protocol@workspace:packages/sync-protocol"],
 
-    "@proton-drive-unofficial/sync-server": ["@proton-drive-unofficial/sync-server@workspace:domains/sync/server"],
+    "@cairn-sync/sync-server": ["@cairn-sync/sync-server@workspace:domains/sync/server"],
 
-    "@proton-drive-unofficial/test-support": ["@proton-drive-unofficial/test-support@workspace:packages/test-support"],
+    "@cairn-sync/test-support": ["@cairn-sync/test-support@workspace:packages/test-support"],
 
     "@tauri-apps/api": ["@tauri-apps/api@2.13.0", "", {}, "sha512-O0uLpOZcFxbHMtkSv8sE6WNTuoUu4pOHtKQn0R6GPAFNJaOgaFa+LrR3emw1jRWA9ebVC8PZUS3Q2p881yFNrA=="],
 

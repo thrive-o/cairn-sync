@@ -1,5 +1,5 @@
 {
-  "name": "@proton-drive-unofficial/test-support",
+  "name": "@cairn-sync/test-support",
   "private": true,
   "license": "GPL-3.0-only",
   "type": "module",

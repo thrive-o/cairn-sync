@@ -1,11 +1,7 @@
 import { beforeEach, describe, expect, test } from "bun:test";
 import { chmod, mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import {
-  EXECUTABLE_MODE,
-  runBunScript,
-  useTempDirectory,
-} from "@proton-drive-unofficial/test-support";
+import { EXECUTABLE_MODE, runBunScript, useTempDirectory } from "@cairn-sync/test-support";
 
 const TARGET_MODULE = join(import.meta.dir, "targetTriple.ts");
 const HOST_TRIPLE = "x86_64-unknown-linux-gnu";

@@ -1,4 +1,4 @@
-# Proton Drive Bridge
+# Cairn
 
 A Linux desktop app that wraps the Proton Drive web app in a lightweight
 Tauri window and keeps a local folder in two-way sync with Proton Drive through

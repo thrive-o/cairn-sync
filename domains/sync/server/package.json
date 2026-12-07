@@ -1,5 +1,5 @@
 {
-  "name": "@proton-drive-unofficial/sync-server",
+  "name": "@cairn-sync/sync-server",
   "private": true,
   "license": "GPL-3.0-only",
   "type": "module",
@@ -9,9 +9,9 @@
     "build": "bun build --minify --target=bun src/main.ts --outfile dist/sync.js"
   },
   "dependencies": {
-    "@proton-drive-unofficial/sync-protocol": "workspace:*"
+    "@cairn-sync/sync-protocol": "workspace:*"
   },
   "devDependencies": {
-    "@proton-drive-unofficial/test-support": "workspace:*"
+    "@cairn-sync/test-support": "workspace:*"
   }
 }

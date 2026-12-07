@@ -3,8 +3,9 @@
 A Tauri 2 app for Linux. It shows the Proton Drive web app in its own window
 and runs the sync engine as a background program.
 
-The app is called Proton Drive Bridge and is licensed under GPL-3.0-only. The
-identifier `org.drivebridge.app` and the icon are placeholders.
+The app is called Cairn and is licensed under GPL-3.0-only. Its identifier is
+`eu.thriveo.cairn`. The icon is an original drawing, kept as `icons/source.svg`
+with the PNG and ICO files rendered from it.
 
 ## What it does
 
@@ -31,7 +32,7 @@ identifier `org.drivebridge.app` and the icon are placeholders.
   events during a bridged drag. Whole files are held in
   page memory, so very large files are heavy; folders are ignored. Navigation to
   `file://` URLs is refused (`drop_guard.rs`).
-- Tray icon: the Proton Drive icon with a small badge for the sync state
+- Tray icon: the Cairn icon with a small badge for the sync state
   (syncing, synced, error). Menu: Open Proton Drive, Open synced folder (opens
   the local folder with `xdg-open`, or the settings window when none is set),
   Sync settings, Sync now, Quit.
